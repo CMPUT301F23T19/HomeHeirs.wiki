@@ -1,4 +1,4 @@
-Below is our draft of the preliminary User Interface (UI) design. Our major dialog components can be in our [storyboard sequences](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/Storyboard-Sequences). 
+Below is our draft of the preliminary User Interface (UI) design. Our major dialog components can be found in our [storyboard sequences](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/Storyboard-Sequences). 
 
 Although it is a preliminary design, we believe we have covered everything the client wants for their mobile application.
 * A user's profile is unique as there will be checks involved to ensure no same usernames are allowed
