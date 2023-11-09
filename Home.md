@@ -7,7 +7,7 @@
 |Arsalan Ahmed |arsalan3|arsalanahmed2158
 |Archi |archi1|archip1
 |Dexter |dramos1|dxxtxr1
-|Riyasat |riyasat |
+|Riyasat |riyasat |riyasatzaman
 |Rayyan |rashid4 |rayyanrashid02
 |Sagar |murgan| GeekgaChad
 
