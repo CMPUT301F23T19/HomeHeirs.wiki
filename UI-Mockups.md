@@ -1,3 +1,5 @@
+## Project Part 2
+
 Below is our draft of the preliminary User Interface (UI) design. Our major dialog components can be found in our [storyboard sequences](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/Storyboard-Sequences). 
 
 Although it is a preliminary design, we believe we have covered everything the client wants for their mobile application.
@@ -14,3 +16,10 @@ Although it is a preliminary design, we believe we have covered everything the c
 ![Main Screen](https://github.com/CMPUT301F23T19/HomeHeirs/assets/124740926/6b5439bc-450d-40b0-8759-fbeb8e061c87)
 ![Item Screen](https://github.com/CMPUT301F23T19/HomeHeirs/assets/124740926/b8946029-51a1-4780-bf8c-4120f20f52b4)
 
+***
+
+## Project Part 3
+
+Below is our revised UI mockup and storyboard sequences combined into one. You can find the full version of it on [Figma](https://www.figma.com/file/LxHOfJws109RewEv2GKwKR/CMPUT-301-UI-Mockup%2FStoryboard?type=design&node-id=0%3A1&mode=design&t=jKdDF5DNAHBdgtCf-1), or download a PDF version of it [here](https://github.com/CMPUT301F23T19/HomeHeirs/files/13315297/UI_Mockup_Storyboard.pdf).
+
+![UI_Mockup_Storyboard](https://github.com/CMPUT301F23T19/HomeHeirs/assets/124740926/09ffcab9-5fe6-4704-b059-10c04dcf7c40)
