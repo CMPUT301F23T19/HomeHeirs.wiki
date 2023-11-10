@@ -18,6 +18,7 @@ HomeHeirs is an android app serving the purpose of keeping track of household in
 
 ## Project Meeting Minutes
 * [Meeting minute 1](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/(1)-Meeting-Minutes-%E2%80%90-10-%E2%80%90-28-%E2%80%90-2023)
+* [Meeting minute 2](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/(2)-Meeting-Minutes-%E2%80%90-11-%E2%80%90-09-%E2%80%90-2023)
 
 ## Project Design specifics
 * [UI Mockups](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/UI-Mockups)
