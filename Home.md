@@ -24,3 +24,4 @@ HomeHeirs is an android app serving the purpose of keeping track of household in
 * [UI Mockups](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/UI-Mockups)
 * [Storyboard Sequences](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/Storyboard-Sequences)
 * [CRC Cards](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/CRC-Cards)
+* [UML Diagram](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/UML-Diagram)
