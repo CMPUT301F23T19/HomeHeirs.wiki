@@ -27,9 +27,9 @@ Follow along our discussions throughout the project:
 
 |Student name|CCID|Github Username
 |------------|------|------|
-|Archi Patel|archi1|archip1
-|Arsalan Ahmed|arsalan3|arsalanahmed2158
-|Dexter Ramos|dramos1|dxxtxr1
-|Rayyan Rashid|rashid4|rayyanrashid02
-|Riyasat Zaman|riyasat|riyasatzaman
-|Sagar Murgan|murgan|GeekgaChad
+|Archi Patel|archi1|[archip1](https://github.com/archip1)
+|Arsalan Ahmed|arsalan3|[arsalanahmed2158](https://github.com/arsalanahmed2158)
+|Dexter Ramos|dramos1|[dxxtxr1](https://github.com/dxxtxr1)
+|Rayyan Rashid|rashid4|[rayyanrashid02](https://github.com/rayyanrashid02)
+|Riyasat Zaman|riyasat|[riyasatzaman](https://github.com/riyasatzaman)
+|Sagar Murgan|murgan|[GeekgaChad](https://github.com/GeekgaChad)
