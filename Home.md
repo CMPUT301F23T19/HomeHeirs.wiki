@@ -25,7 +25,7 @@ Follow along our discussions throughout the project:
 
 ## Meet the Team
 
-|Student name|CCID|Github Username
+|Member|CCID|GitHub Username
 |------------|------|------|
 |Archi Patel|archi1|[archip1](https://github.com/archip1)
 |Arsalan Ahmed|arsalan3|[arsalanahmed2158](https://github.com/arsalanahmed2158)
