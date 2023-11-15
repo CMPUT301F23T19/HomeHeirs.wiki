@@ -1,4 +1,4 @@
-# Welcome to the HomeHeirs wiki!
+# Welcome to the HomeHeirs Wiki!
 
 ## Team Members
 
