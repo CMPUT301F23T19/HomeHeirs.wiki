@@ -28,9 +28,9 @@ Follow along our discussions throughout the project:
 
 |Student name|CCID|Github Username
 |------------|------|------|
-|Arsalan Ahmed|arsalan3|arsalanahmed2158
 |Archi Patel|archi1|archip1
+|Arsalan Ahmed|arsalan3|arsalanahmed2158
 |Dexter Ramos|dramos1|dxxtxr1
-|Riyasat Zaman|riyasat|riyasatzaman
 |Rayyan Rashid|rashid4|rayyanrashid02
+|Riyasat Zaman|riyasat|riyasatzaman
 |Sagar Murgan|murgan|GeekgaChad
