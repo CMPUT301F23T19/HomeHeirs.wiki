@@ -3,8 +3,7 @@
 <details>
 <summary><a href="#">Project Deliverables</a></summary>
 
-- [UI Mockups](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/UI-Mockups)
-- [Storyboard Sequences](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/Storyboard-Sequences)
+- [UI Storyboard](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/UI-Mockups)
 - [CRC Cards](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/CRC-Cards)
 - [UML Diagram](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/UML-Diagram)
 </details>
