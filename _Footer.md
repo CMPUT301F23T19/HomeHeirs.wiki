@@ -1,0 +1,1 @@
+[Home](https://github.com/CMPUT301F23T19/HomeHeirs/wiki)
