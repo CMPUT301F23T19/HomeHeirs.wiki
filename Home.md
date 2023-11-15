@@ -17,7 +17,7 @@ Explore our Wiki for more in-depth documentation on:
 * [CRC Cards](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/CRC-Cards): Learn more about our app's class responsibilities, and relationships with other classes.
 * [UML Diagram](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/UML-Diagram): Visualize, and understand the structure and behaviour of our system.
 
-## Project Meeting Minutes
+## Meeting Minutes
 
 Follow along our discussions throughout the project:
 
