@@ -8,9 +8,9 @@ Welcome to our collaborative space for developing HomeHeirs! This Wiki will serv
 
 HomeHeirs is an Android application serving the purpose of keeping track of household inventory. Our goal is to make the user's life simple by designing HomeHeirs to efficiently record and manage items that they own, and store all their relevant information.
 
-## Documentation
+## Project Deliverables
 
-Explore our Wiki for more in-depth documentation on:
+Explore our Wiki for a more in-depth look at our deliverables:
 
 * [UI Mockups](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/UI-Mockups): Visualize, and review our proposed design for the app's user interface (UI).
 * [Storyboard Sequences](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/Storyboard-Sequences): Visualize how interacting with the UI works within our app.
