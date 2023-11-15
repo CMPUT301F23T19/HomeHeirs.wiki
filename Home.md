@@ -12,7 +12,7 @@ HomeHeirs is an Android application serving the purpose of keeping track of hous
 
 Explore our Wiki for a more in-depth look at our deliverables:
 
-* [UI Mockups](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/UI-Mockups): Visualize, and review our proposed design for the app's user interface (UI), and see how interacting with the UI works within our app.
+* [UI Storyboard](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/UI-Mockups): Visualize, and review our proposed design for the app's user interface (UI), and see how interacting with the UI works within our app.
 * [CRC Cards](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/CRC-Cards): Learn more about our app's class responsibilities, and relationships with other classes.
 * [UML Diagram](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/UML-Diagram): Visualize, and understand the structure and behaviour of our system.
 
