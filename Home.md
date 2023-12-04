@@ -25,7 +25,7 @@ Follow along our discussions throughout the project:
 * [Meeting Minutes 3](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/Meeting-Minutes-%E2%80%90-11-%E2%80%90-09-%E2%80%90-2023)
 * [Meeting Minutes 4](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/(3)-Meeting-Minutes-%E2%80%90-11-%E2%80%90-20-%E2%80%90-2023)
 * [Meeting Minutes 5](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/Meeting-Minutes-%E2%80%90-11-%E2%80%90-22-%E2%80%90-2023)
-* [Meeting Minutes 6](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/(4)-Meeting-Minutes-%E2%80%90-12-%E2%80%90-01-%E2%80%90-2023)
+* [Meeting Minutes 6](https://github.com/CMPUT301F23T19/HomeHeirs/wiki/Meeting-Minutes-%E2%80%90-12-%E2%80%90-01-%E2%80%90-2023)
 ## Meet the Team
 
 |Member|CCID|GitHub Username
