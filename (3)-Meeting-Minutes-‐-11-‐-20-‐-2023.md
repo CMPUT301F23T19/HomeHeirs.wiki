@@ -22,7 +22,7 @@
 |Dexter |   Work on implementing all filtering features, Javadocs   |
 |Sagar |  Help Archi implement Sorting   |
 |Rayyan |  Work on implementing all scanning features, Javadocs    |
-|Riyasat |  Implement Unit Tests    |
+|Riyasat |  Finish Sorting Algorithm    |
 
 
 
