@@ -34,6 +34,14 @@ Additional storyboard comments:
 
 ## Project Part 3
 
-Below is our revised UI mockup and storyboard sequences combined into one. You can find the full version of it on [Figma](https://www.figma.com/file/LxHOfJws109RewEv2GKwKR/CMPUT-301-UI-Mockup%2FStoryboard?type=design&node-id=0%3A1&mode=design&t=jKdDF5DNAHBdgtCf-1), or download a PDF version of it [here](https://github.com/CMPUT301F23T19/HomeHeirs/files/13322147/UI_Mockup_Storyboard.pdf).
+Below is our revised UI mockup and storyboard sequences combined into one. You can find the full version of it on [Figma](https://www.figma.com/file/LxHOfJws109RewEv2GKwKR/CMPUT-301-UI-Mockup%2FStoryboard?type=design&node-id=0%3A1&mode=design&t=jKdDF5DNAHBdgtCf-1), or download the [PDF version](https://github.com/CMPUT301F23T19/HomeHeirs/files/13322147/UI_Mockup_Storyboard.pdf).
 
 ![UI_Mockup_Storyboard](https://github.com/CMPUT301F23T19/HomeHeirs/assets/124740926/aae0aadf-64da-434e-90bc-544e2896e245)
+
+***
+
+## Project Part 4
+
+Below is our final UI mockup and storyboard sequence. You can find the full version of it on [Figma](https://www.figma.com/file/LxHOfJws109RewEv2GKwKR/CMPUT-301-UI-Mockup%2FStoryboard?type=design&node-id=0%3A1&mode=design&t=TzOyrWJmWFDQVu1m-1), or download the [PDF version](https://github.com/CMPUT301F23T19/HomeHeirs/files/13551965/Final_UI_Mockup_Storyboard.pdf).
+
+![Final_UI_Mockup_Storyboard](https://github.com/CMPUT301F23T19/HomeHeirs/assets/124740926/793ba3d1-30bc-4c28-af9c-81fd5e73a579)
