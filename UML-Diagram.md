@@ -8,6 +8,6 @@ The full version of our UML Diagram can be downloaded as a PDF version [here](ht
 
 ## Project Part 4
 
-The full version of our final UML Diagram can be viewed on [Figma](https://www.figma.com/file/O0wMtjaKHNOsuUSdx7z69z/HomeHeirs-UML?type=whiteboard&node-id=309%3A253&t=XxlyZNgqGyDlFiuh-1) and it can be downloaded as a PDF version [here](https://github.com/CMPUT301F23T19/HomeHeirs/files/13552568/Final_HomeHeirs_UML.pdf).
+The full version of our final UML Diagram can be viewed on [Figma](https://www.figma.com/file/O0wMtjaKHNOsuUSdx7z69z/HomeHeirs-UML?type=whiteboard&node-id=309%3A253&t=XxlyZNgqGyDlFiuh-1) and it can be downloaded as a PDF version [here](https://github.com/CMPUT301F23T19/HomeHeirs/files/13573300/Final_HomeHeirs_UML.pdf).
 
-<img width="5744" alt="Final_HomeHeirs_UML" src="https://github.com/CMPUT301F23T19/HomeHeirs/assets/124740926/41c7640c-f1f8-4b7a-a34c-d16a15134051">
+<img width="5744" alt="Final_HomeHeirs_UML" src="https://github.com/CMPUT301F23T19/HomeHeirs/assets/124740926/d70abb76-a9a1-49b2-bb3d-013ad8116cf5">
